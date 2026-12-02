@@ -1,31 +1,37 @@
 fx_version 'cerulean'
 game 'gta5'
 lua54 'yes'
-author 'Kakarot'
-description 'Allows players to sell hotdogs to npcs for money'
-version '1.5.0'
+name 'vanta-hotdogjob'
+author 'Vanta Core (based on qb-hotdogjob by Kakarot)'
+description 'Hot dog stand job for Vanta Core: the stand, the stock, the prices and the sales are all decided by the server'
+version '2.0.0'
+repository 'https://github.com/Vanta-Core-FiveM/vanta-hotdogjob'
 
-ui_page 'html/ui.html'
+-- Resources that depend on qb-hotdogjob keep working.
+provide 'qb-hotdogjob'
 
 shared_scripts {
-    '@qb-core/shared/locale.lua',
+    '@vanta-core/shared/locale.lua',
     'locales/en.lua',
     'locales/*.lua',
-    'config.lua'
+    'config.lua',
 }
 
+-- No PolyZone, qb-minigames, progressbar or jQuery needed: lib/ has the progress bar, the page has the skill check.
 client_scripts {
-    '@PolyZone/client.lua',
-    '@PolyZone/BoxZone.lua',
-    '@PolyZone/EntityZone.lua',
-    'client.lua'
+    'lib/client.lua',
+    'client/main.lua',
 }
 
-server_script 'server.lua'
+server_script 'server/main.lua'
+
+ui_page 'html/index.html'
 
 files {
-    'html/ui.html',
-    'html/ui.css',
-    'html/ui.js',
-    'html/icon.png',
+    'html/index.html',
+    'html/vanta.css',
+    'html/hotdog.css',
+    'html/app.js',
 }
+
+dependency 'vanta-core'

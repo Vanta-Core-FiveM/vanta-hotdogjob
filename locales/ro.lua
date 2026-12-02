@@ -27,14 +27,14 @@ local Translations = {
         start_work = 'Incepe munca',
         stop_working = '[E]-Opreste munca',
         stop_work = 'Opreste munca',
-        grab_stall = '[~g~G~s~]-Misca carutul',
-        drop_stall = '[~g~G~s~]-Opreste carutul',
+        grab_stall = '[G]-Misca carutul',
+        drop_stall = '[G]-Opreste carutul',
         grab = 'Misca carutul',
         prepare = 'Prepara un Hotdog',
         toggle_sell = 'Activeaza/dezactiveaza vanzarea',
-        selling_prep = '[~g~E~s~]-Pregateste un hotdog [Vanzare: ~g~Activa~w~]',
-        not_selling = '[~g~E~s~]-Pregateste un hotdog [Vanzare: ~r~Inactiva~w~]',
-        sell_dogs = '[~g~7~s~] Vinde %{value} x HotDogs pentru suma de $%{value2} / [~g~8~s~] Refuza',
+        selling_prep = '[E]-Pregateste un hotdog [Vanzare: Activa]',
+        not_selling = '[E]-Pregateste un hotdog [Vanzare: Inactiva]',
+        sell_dogs = '[7] Vinde %{value} x HotDogs pentru suma de $%{value2} / [8] Refuza',
         sell_dogs_target = 'Vinde %{value} x HotDogs pentru suma de $%{value2}',
         admin_removed = "Carutul de Hot Dog a fost sters",
         label_a = "Perfect (A)",
@@ -46,7 +46,7 @@ local Translations = {
     }
 }
 
-if GetConvar('qb_locale', 'en') == 'ro' then
+if GetConvar('vanta_locale', GetConvar('qb_locale', 'en')) == 'ro' then
     Lang = Locale:new({
         phrases = Translations,
         warnOnMissing = true,

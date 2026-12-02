@@ -18,16 +18,16 @@ local Translations = {
     info = {
         command = "Détruire le Stand à Hot-Dogs (Admin Only)",
         blip_name = 'Stand Hot-Dogs',
-        start_working = '[~g~E~s~] Commencer a travailler',
+        start_working = '[E] Commencer a travailler',
         start_work = 'Commencer a travailler',
-        stop_working = '[~g~E~s~] Arrêter de travailler',
+        stop_working = '[E] Arrêter de travailler',
         stop_work = 'Arrêter de travailler',
-        grab_stall = '[~g~G~s~] Prendre le Stand',
-        drop_stall = '[~g~G~s~] Lacher le Stand',
+        grab_stall = '[G] Prendre le Stand',
+        drop_stall = '[G] Lacher le Stand',
         grab = 'Prendre le Stand',
-        selling_prep = '[~g~E~s~] Préparer un Hot-Dogs [Sale: ~g~En vente~w~]',
-        not_selling = '[~g~E~s~] Préparer un Hot-Dogs [Sale: ~r~Pas en vente~w~]',
-        sell_dogs = '[~g~7~s~] Vendre %{value} x Hot-Dogs pour $%{value2} / [~g~8~s~] Rejeter',
+        selling_prep = '[E] Préparer un Hot-Dogs [Sale: En vente]',
+        not_selling = '[E] Préparer un Hot-Dogs [Sale: Pas en vente]',
+        sell_dogs = '[7] Vendre %{value} x Hot-Dogs pour $%{value2} / [8] Rejeter',
         admin_removed = "Stand à Hot-Dogs retiré",
         label_a = "Parfait (A)",
         label_b = "Rare (B)",
@@ -39,7 +39,7 @@ local Translations = {
     }
 }
 
-if GetConvar('qb_locale', 'en') == 'fr' then
+if GetConvar('vanta_locale', GetConvar('qb_locale', 'en')) == 'fr' then
     Lang = Locale:new({
         phrases = Translations,
         warnOnMissing = true,

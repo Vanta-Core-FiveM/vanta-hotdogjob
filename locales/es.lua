@@ -23,14 +23,14 @@ local Translations = {
         start_work = 'Empezar a trabajar',
         stop_working = '[E] Dejar de trabajar',
         stop_work = 'Dejar de trabajar',
-        grab_stall = '[~g~G~s~] Tomar puesto',
-        drop_stall = '[~g~G~s~] dejar puesto',
+        grab_stall = '[G] Tomar puesto',
+        drop_stall = '[G] dejar puesto',
         grab = 'Puesto de agarre',
         prepare = 'Preparar perro caliente',
         toggle_sell = 'Alternar la venta',
-        selling_prep = '[~g~E~s~] preparar perro caliente [Venta: ~g~Vendiendo~w~]',
-        not_selling = '[~g~E~s~] Hotdog prepare [Sale: ~r~Not Selling~w~]',
-        sell_dogs = '[~g~7~s~] Vender %{value} x perros caliente por $%{value2} / [~g~8~s~] Rechazar',
+        selling_prep = '[E] preparar perro caliente [Venta: Vendiendo]',
+        not_selling = '[E] Hotdog prepare [Sale: Not Selling]',
+        sell_dogs = '[7] Vender %{value} x perros caliente por $%{value2} / [8] Rechazar',
         sell_dogs_target = 'Vender %{value} x perros caliente por $%{value2}',
         admin_removed = "Puesto de perritos calientes eliminado",
         label_a = "Perfecto (A)",
@@ -43,7 +43,7 @@ local Translations = {
     }
 }
 
-if GetConvar('qb_locale', 'en') == 'es' then
+if GetConvar('vanta_locale', GetConvar('qb_locale', 'en')) == 'es' then
     Lang = Locale:new({
         phrases = Translations,
         warnOnMissing = true,

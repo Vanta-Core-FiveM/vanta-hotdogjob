@@ -23,14 +23,14 @@ local Translations = {
         start_work = 'Start met werken',
         stop_working = '[E] Stop met werken',
         stop_work = 'Stop met werken',
-        grab_stall = '[~g~G~s~] Pak kraam vast',
-        drop_stall = '[~g~G~s~] Laat kraam los',
+        grab_stall = '[G] Pak kraam vast',
+        drop_stall = '[G] Laat kraam los',
         grab = 'Pak kraam',
         prepare = 'Hotdog bereiden',
         toggle_sell = 'Verkopen',
-        selling_prep = '[~g~E~s~] Hotdog bereiden [Sale: ~g~verkopen~w~]',
-        not_selling = '[~g~E~s~] Hotdog bereiden [Sale: ~r~niet verkopen~w~]',
-        sell_dogs = '[~g~7~s~] Verkoop %{value} x HotDogs voor $%{value2} / [~g~8~s~] afwijzen',
+        selling_prep = '[E] Hotdog bereiden [Sale: verkopen]',
+        not_selling = '[E] Hotdog bereiden [Sale: niet verkopen]',
+        sell_dogs = '[7] Verkoop %{value} x HotDogs voor $%{value2} / [8] afwijzen',
         sell_dogs_target = 'Verkoop %{value} x HotDogs voor $%{value2}',
         admin_removed = "Hot Dog Stand verwijderd",
         label_a = "Perfect (A)",
@@ -43,7 +43,7 @@ local Translations = {
     }
 }
 
-if GetConvar('qb_locale', 'en') == 'nl' then
+if GetConvar('vanta_locale', GetConvar('qb_locale', 'en')) == 'nl' then
     Lang = Lang or Locale:new({
         phrases = Translations,
         warnOnMissing = true,

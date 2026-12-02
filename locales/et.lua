@@ -23,14 +23,14 @@ local Translations = {
         start_work = 'Alusta töötamist',
         stop_working = '[E] Lõpeta töötamine',
         stop_work = 'Lõpeta töötamine',
-        grab_stall = '[~g~G~s~] Haara Stall',
-        drop_stall = '[~g~G~s~] Vabastage Stall',
+        grab_stall = '[G] Haara Stall',
+        drop_stall = '[G] Vabastage Stall',
         grab = 'Haara Stall',
         prepare = 'Valmistage HotDogi',
         toggle_sell = 'Lülitage müümine sisse',
-        selling_prep = '[~g~E~s~] Hotdog valmistada [Müük: ~g~Müün~w~]',
-        not_selling = '[~g~E~s~] Hotdog valmistada [Müük: ~r~Ei müü~w~]',
-        sell_dogs = '[~g~7~s~] Müü %{value} x HotDogs hinnaga $%{value2} / [~g~8~s~] Keeldu',
+        selling_prep = '[E] Hotdog valmistada [Müük: Müün]',
+        not_selling = '[E] Hotdog valmistada [Müük: Ei müü]',
+        sell_dogs = '[7] Müü %{value} x HotDogs hinnaga $%{value2} / [8] Keeldu',
         sell_dogs_target = 'Müü %{value} x HotDogs hinnaga $%{value2}',
         admin_removed = "Hot Dogi Stand eemaldatud",
         label_a = "Täiuslik (A)",
@@ -43,7 +43,7 @@ local Translations = {
     }
 }
 
-if GetConvar('qb_locale', 'en') == 'et' then
+if GetConvar('vanta_locale', GetConvar('qb_locale', 'en')) == 'et' then
     Lang = Locale:new({
         phrases = Translations,
         warnOnMissing = true,

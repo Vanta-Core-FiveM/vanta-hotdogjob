@@ -19,18 +19,18 @@ local Translations = {
     info = {
         command = "Apagar Stand (Apenas Admin)",
         blip_name = 'Stand De Cachorros Quentes',
-        start_working = '[~g~E~s~] Começar Trabalho',
+        start_working = '[E] Começar Trabalho',
         start_work = 'Começar Trabalho',
-        stop_working = '[~g~E~s~] Parar Trabalho',
+        stop_working = '[E] Parar Trabalho',
         stop_work = 'Parar Trabalho',
-        grab_stall = '[~g~G~s~] Empurrar Stand',
-        drop_stall = '[~g~G~s~] Soltar Stand',
+        grab_stall = '[G] Empurrar Stand',
+        drop_stall = '[G] Soltar Stand',
         grab = 'Soltar Stand',
         prepare = 'Preparar cachorro-quente',
         toggle_sell = 'Ativar venda',
-        selling_prep = '[~g~E~s~] A preparar cachorro [Vendas: ~g~Abertas~w~]',
-        not_selling = '[~g~E~s~] A preparar cachorro [Vendas: ~r~Fechadas~w~]',
-        sell_dogs = '[~g~7~s~] Vender %{value} x Cachorros por %{value2}€ / [~g~8~s~] Rejeitar',
+        selling_prep = '[E] A preparar cachorro [Vendas: Abertas]',
+        not_selling = '[E] A preparar cachorro [Vendas: Fechadas]',
+        sell_dogs = '[7] Vender %{value} x Cachorros por %{value2}€ / [8] Rejeitar',
         sell_dogs_target = 'Vender %{value} x Cachorros for $%{value2}€',
         admin_removed = "Stand De Cachorros Quentes Removido",
         label_a = "Perfeito (A)",
@@ -42,7 +42,7 @@ local Translations = {
     }
 }
 
-if GetConvar('qb_locale', 'en') == 'pt' then
+if GetConvar('vanta_locale', GetConvar('qb_locale', 'en')) == 'pt' then
     Lang = Locale:new({
         phrases = Translations,
         warnOnMissing = true,

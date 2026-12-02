@@ -18,16 +18,16 @@ local Translations = {
     info = { -- you need font arabic --
         command = "حذف الحامل (المسؤول فقط)",
         blip_name = 'ﻖﻧﺎﻘﻧ ﺔﺑﺮﻋ',
-        start_working = '[~g~E~s~] - ﻞﻤﻌﻟﺍ ﺀﺪﺑ',
+        start_working = '[E] - ﻞﻤﻌﻟﺍ ﺀﺪﺑ',
         start_work = 'ﻞﻤﻌﻟﺍ ﺀﺪﺑ',
-        stop_working = '[~g~E~s~] - ﻞﻤﻌﻟﺍ ﻦﻋ ﻒﻗﻮﺗ',
+        stop_working = '[E] - ﻞﻤﻌﻟﺍ ﻦﻋ ﻒﻗﻮﺗ',
         stop_work = 'ﻞﻤﻌﻟﺍ ﻦﻋ ﻒﻗﻮﺗ',
-        grab_stall = '[~g~G~s~] - ﻚﺸﻜﻟﺍ ﻚﻳﺮﺤﺗ',
-        drop_stall = '[~g~G~s~] - ﻚﺸﻜﻟﺍ ﻙﺮﺗ',
+        grab_stall = '[G] - ﻚﺸﻜﻟﺍ ﻚﻳﺮﺤﺗ',
+        drop_stall = '[G] - ﻚﺸﻜﻟﺍ ﻙﺮﺗ',
         grab = 'ﻚﺸﻜﻟﺍ ﻚﻳﺮﺤﺗ',
-        selling_prep = '[~g~E~s~] ﺝﻭﺩ ﺕﻮﻬﻟﺍ ﺮﻴﻀﺤﺗ / [~g~ﻊﻴﺒﺗ ﺖﻧﺍ~w~]',
-        not_selling = '[~g~E~s~] ﺝﻭﺩ ﺕﻮﻬﻟﺍ ﺮﻴﻀﺤﺗ / [~r~ﻊﻴﺒﻟﺍ ﻦﻋ ﻒﻗﻮﺘﻣ~w~]',
-        sell_dogs = '[~g~7~s~] %{value} x HotDogs = $%{value2} / [~g~8~s~] ﺾﻓﺭ',
+        selling_prep = '[E] ﺝﻭﺩ ﺕﻮﻬﻟﺍ ﺮﻴﻀﺤﺗ / [ﻊﻴﺒﺗ ﺖﻧﺍ]',
+        not_selling = '[E] ﺝﻭﺩ ﺕﻮﻬﻟﺍ ﺮﻴﻀﺤﺗ / [ﻊﻴﺒﻟﺍ ﻦﻋ ﻒﻗﻮﺘﻣ]',
+        sell_dogs = '[7] %{value} x HotDogs = $%{value2} / [8] ﺾﻓﺭ',
         admin_removed = "إزالة موقف هوت دوج",
         label_a = "(A) الأفضل",
         label_b = "(B) متوسط",
@@ -35,7 +35,7 @@ local Translations = {
     }
 }
 
-if GetConvar('qb_locale', 'en') == 'ar' then
+if GetConvar('vanta_locale', GetConvar('qb_locale', 'en')) == 'ar' then
     Lang = Locale:new({
         phrases = Translations,
         warnOnMissing = true,
